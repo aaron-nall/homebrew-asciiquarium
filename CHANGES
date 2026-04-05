@@ -1,0 +1,17 @@
+Changes for Asciiquarium
+
+Version 1.2 2026-04-05
+	- Added command line feature flags (+feature/-feature) to enable/disable
+	  individual visual features (water, castle, seaweed, fish, ship, whale,
+	  monster, bigfish, shark, fishhook, swan, ducks, dolphins)
+	- Shark and fishhook are now off by default
+	- Added --help/-h flag
+	- Added Nix package (default.nix) and Homebrew formula for easier installation
+
+Version 1.1 2013-03-09
+	- Automatically redraw when the terminal size changes
+	- Added fish hook, swan, ducks and dolphins
+	- Updated GPL license file
+	
+Version 1.0 2005-09-02
+	- Initial public release
