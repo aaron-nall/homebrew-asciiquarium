@@ -24,7 +24,7 @@ Installation via Homebrew (macOS)
 ---------------------------------
 
   brew tap aaron-nall/asciiquarium
-  brew install asciiquarium
+  brew install aaron-nall/asciiquarium/asciiquarium
 
 Installation via Nix
 --------------------
