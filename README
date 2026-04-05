@@ -23,8 +23,8 @@ you might get it to run under cygwin).
 Installation via Homebrew (macOS)
 ---------------------------------
 
-  brew tap aaron-nall/asciiquarium https://github.com/aaron-nall/asciiquarium
-  brew install aaron-nall/asciiquarium/asciiquarium
+  brew tap aaron-nall/asciiquarium
+  brew install asciiquarium
 
 Installation via Nix
 --------------------

@@ -1,11 +1,11 @@
 class Asciiquarium < Formula
   desc "Enjoy the mysteries of the sea from the safety of your own terminal"
-  homepage "https://github.com/aaron-nall/asciiquarium"
-  url "https://github.com/aaron-nall/asciiquarium/archive/refs/tags/v1.2.tar.gz"
-  sha256 "4c58f897400877a12792ed9bb4428b1f445be27cb92bb5c5986246caac61b404"
+  homepage "https://github.com/aaron-nall/homebrew-asciiquarium"
+  url "https://github.com/aaron-nall/homebrew-asciiquarium/archive/refs/tags/v1.2.tar.gz"
+  sha256 "b6fc0a22a6823ec022c19a4f9264bb4866b0844a2980bc15f63f9e904e6f6c5c"
   license "GPL-2.0-or-later"
 
-  head "https://github.com/aaron-nall/asciiquarium.git", branch: "main"
+  head "https://github.com/aaron-nall/homebrew-asciiquarium.git", branch: "main"
 
   depends_on "perl"
 
