@@ -2,9 +2,7 @@ class Asciiquarium < Formula
   desc "Enjoy the mysteries of the sea from the safety of your own terminal"
   homepage "https://github.com/aaron-nall/asciiquarium"
   url "https://github.com/aaron-nall/asciiquarium/archive/refs/tags/v1.2.tar.gz"
-  # Update sha256 after creating the v1.2 tag:
-  #   curl -sL https://github.com/aaron-nall/asciiquarium/archive/refs/tags/v1.2.tar.gz | sha256sum
-  sha256 "PLACEHOLDER"
+  sha256 "4c58f897400877a12792ed9bb4428b1f445be27cb92bb5c5986246caac61b404"
   license "GPL-2.0-or-later"
 
   head "https://github.com/aaron-nall/asciiquarium.git", branch: "main"
