@@ -2,7 +2,7 @@ class Asciiquarium < Formula
   desc "Enjoy the mysteries of the sea from the safety of your own terminal"
   homepage "https://github.com/aaron-nall/homebrew-asciiquarium"
   url "https://github.com/aaron-nall/homebrew-asciiquarium/archive/refs/tags/v1.2.tar.gz"
-  sha256 "b6fc0a22a6823ec022c19a4f9264bb4866b0844a2980bc15f63f9e904e6f6c5c"
+  sha256 "72eba5a187e2aeca9be5054674f9c05f11f283ed79481f788cff601968cd95f9"
   license "GPL-2.0-or-later"
 
   head "https://github.com/aaron-nall/homebrew-asciiquarium.git", branch: "main"
