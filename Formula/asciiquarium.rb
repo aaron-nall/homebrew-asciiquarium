@@ -29,6 +29,7 @@ class Asciiquarium < Formula
       end
     end
 
+    chmod 0755, "asciiquarium"
     bin.install "asciiquarium"
     bin.env_script_all_files(libexec/"bin", PERL5LIB: ENV["PERL5LIB"])
   end
